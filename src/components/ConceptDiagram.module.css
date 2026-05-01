@@ -1,0 +1,12 @@
+.wrap {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  padding: 16px;
+  overflow-x: auto;
+}
+
+.svg {
+  display: block;
+  min-width: 280px;
+}

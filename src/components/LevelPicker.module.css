@@ -1,0 +1,74 @@
+.picker {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 14px 12px;
+  border-radius: var(--radius-lg);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.18s var(--ease-out);
+  font-family: var(--font-display);
+}
+
+.btn:hover {
+  background: var(--surface-raised);
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
+.emoji {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.tagline {
+  font-size: 10px;
+  font-family: var(--font-body);
+  font-style: italic;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+/* Active states */
+.btn.kid {
+  background: var(--kid-bg);
+  border-color: var(--kid-border);
+  color: var(--kid-text);
+}
+.btn.kid .tagline { color: var(--kid-accent); opacity: 0.7; }
+
+.btn.student {
+  background: var(--student-bg);
+  border-color: var(--student-border);
+  color: var(--student-text);
+}
+.btn.student .tagline { color: var(--student-accent); opacity: 0.7; }
+
+.btn.engineer {
+  background: var(--engineer-bg);
+  border-color: var(--engineer-border);
+  color: var(--engineer-text);
+}
+.btn.engineer .tagline { color: var(--engineer-accent); opacity: 0.7; }
+
+@media (max-width: 480px) {
+  .tagline { display: none; }
+  .btn { padding: 12px 8px; }
+}
